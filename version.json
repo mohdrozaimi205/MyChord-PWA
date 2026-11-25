@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "1.0.31",
-  "url": "https://github.com/mohdrozaimi205/MyChord/releases/download/v1.0.31/MyChord-v1.0.31.apk",
-  "notes_ms": "• Baru: Sound Search — tekan ikon mikrofon di top bar untuk kenal lagu (play, hum atau nyanyi)\n• Carian teks biasa kekal di tab Cari bawah",
-  "notes_en": "• New: Sound Search — tap the mic icon in the top bar to identify songs (play, hum or sing)\n• Regular text search remains in the bottom Search tab"
+  "versionCode": 32,
+  "versionName": "1.0.32",
+  "url": "https://github.com/mohdrozaimi205/MyChord/releases/download/v1.0.32/MyChord-v1.0.32.apk",
+  "notes_ms": "• Betulkan tab Cari/Pustaka/Tetapan yang tutup bar status\n• Kenalpasti lagu: mod Shazam + mod nyanyian/humming\n• Buang login Spotify\n• Tambah kualiti Lossless dengan Hi-Fi Pure automatik\n• Tema Glassmorphism baharu — refleksi air animasi",
+  "notes_en": "• Fix Search/Library/Settings tabs overlapping status bar\n• Song recognition: Shazam mode + singing/humming mode\n• Remove Spotify login\n• Add Lossless quality with auto Hi-Fi Pure mode\n• New Glassmorphism theme — animated water reflection"
 }
