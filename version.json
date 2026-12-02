@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "1.0.32",
-  "url": "https://github.com/mohdrozaimi205/MyChord/releases/download/v1.0.32/MyChord-v1.0.32.apk",
-  "notes_ms": "• Betulkan tab Cari/Pustaka/Tetapan yang tutup bar status\n• Kenalpasti lagu: mod Shazam + mod nyanyian/humming\n• Buang login Spotify\n• Tambah kualiti Lossless dengan Hi-Fi Pure automatik\n• Tema Glassmorphism baharu — refleksi air animasi",
-  "notes_en": "• Fix Search/Library/Settings tabs overlapping status bar\n• Song recognition: Shazam mode + singing/humming mode\n• Remove Spotify login\n• Add Lossless quality with auto Hi-Fi Pure mode\n• New Glassmorphism theme — animated water reflection"
+  "versionCode": 33,
+  "versionName": "1.0.33",
+  "url": "https://github.com/mohdrozaimi205/MyChord/releases/download/v1.0.33/MyChord-v1.0.33.apk",
+  "notes_ms": "• Tema Glass: latar liquid cair dengan gelombang & pantulan cahaya\n• Lirik: latar frost dengan blur supaya mudah dibaca\n• Hi-Res Audio: upsample ke 96 kHz / 32-bit float\n• Pilihan kualiti Lossless baharu dengan Hi-Res ↑96kHz",
+  "notes_en": "• Glass theme: liquid background with flowing waves & caustic reflections\n• Lyrics: frosted glass background with blur for readability\n• Hi-Res Audio: upsample to 96 kHz / 32-bit float\n• New Lossless quality option with Hi-Res ↑96kHz"
 }
