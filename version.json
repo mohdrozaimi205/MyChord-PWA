@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "1.0.33",
-  "url": "https://github.com/mohdrozaimi205/MyChord/releases/download/v1.0.33/MyChord-v1.0.33.apk",
-  "notes_ms": "• Tema Glass: latar liquid cair dengan gelombang & pantulan cahaya\n• Lirik: latar frost dengan blur supaya mudah dibaca\n• Hi-Res Audio: upsample ke 96 kHz / 32-bit float\n• Pilihan kualiti Lossless baharu dengan Hi-Res ↑96kHz",
-  "notes_en": "• Glass theme: liquid background with flowing waves & caustic reflections\n• Lyrics: frosted glass background with blur for readability\n• Hi-Res Audio: upsample to 96 kHz / 32-bit float\n• New Lossless quality option with Hi-Res ↑96kHz"
+  "versionCode": 35,
+  "versionName": "1.0.35",
+  "url": "https://github.com/mohdrozaimi205/MyChord/releases/download/v1.0.35/MyChord-v1.0.35.apk",
+  "notes_ms": "• Tema Glass liquid cair — satu-satunya tema\n• Betulkan lirik: frost jelas tanpa blur, teks gelap mudah dibaca\n• Hi-Res Audio: upsample ke 96 kHz / 32-bit float\n• Pilihan kualiti Lossless baharu dengan Hi-Res ↑96kHz",
+  "notes_en": "• Liquid Glass theme — now the only theme\n• Fix lyrics: clear frost without blur, dark text easy to read\n• Hi-Res Audio: upsample to 96 kHz / 32-bit float\n• New Lossless quality option with Hi-Res ↑96kHz"
 }
